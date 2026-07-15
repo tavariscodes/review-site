@@ -1,0 +1,11 @@
+@import url("https://fonts.jonahsystems.com/fonts/livewesterlyhouse_com/Riposte-Light/stylesheet.css");
+@import url("https://fonts.jonahsystems.com/fonts/livewesterlyhouse_com/Canela-Deck/stylesheet.css");
+@import "tailwindcss";
+
+@theme { --font-sans: "Riposte", "Helvetica Neue", Arial, sans-serif; }
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #f3f1eb; color: #25282a; font-family: "Riposte", "Helvetica Neue", Arial, sans-serif; }
+button, textarea { font: inherit; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; } }

@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f3f1eb" />
+  <title>Share Your Westerly House Experience</title>
+  <meta name="description" content="Record a quick voice note about your visit to Westerly House." />
+  <link rel="preconnect" href="https://fonts.jonahsystems.com" />
+  <link rel="stylesheet" href="https://fonts.jonahsystems.com/fonts/livewesterlyhouse_com/Riposte-Light/stylesheet.css" />
+  <link rel="stylesheet" href="https://fonts.jonahsystems.com/fonts/livewesterlyhouse_com/Canela-Deck/stylesheet.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="min-h-screen bg-[#f3f1eb] text-[#25282a] antialiased selection:bg-[#d6d2c4] selection:text-[#25282a]" style="font-family: 'Riposte', 'Helvetica Neue', Arial, sans-serif;">
+  <div class="pointer-events-none fixed inset-x-0 top-0 h-1 bg-[#727563]" aria-hidden="true"></div>
+
+  <header class="mx-auto flex w-full max-w-6xl items-center justify-between px-5 pb-5 pt-7 sm:px-8 sm:pt-9 lg:px-10">
+    <a href="https://livewesterlyhouse.com/" target="_blank" rel="noreferrer" class="rounded-sm outline-none transition-opacity duration-200 hover:opacity-70 focus-visible:ring-2 focus-visible:ring-[#727563] focus-visible:ring-offset-4 focus-visible:ring-offset-[#f3f1eb]" aria-label="Visit the Westerly House website">
+      <img src="assets/westerly-house-logo.svg" alt="Westerly House" class="h-12 w-auto sm:h-14" />
+    </a>
+    <div class="flex items-center gap-2.5 text-[11px] uppercase tracking-[0.18em] text-[#5e6255] sm:text-xs">
+      <span class="h-1.5 w-1.5 rounded-full bg-[#727563]" aria-hidden="true"></span>
+      <span>Voice review</span>
+    </div>
+  </header>
+
+  <main class="mx-auto grid w-full max-w-6xl flex-1 items-center gap-8 px-4 pb-8 sm:px-8 sm:pb-12 lg:grid-cols-[minmax(0,1fr)_minmax(420px,540px)] lg:gap-16 lg:px-10 lg:pb-16 lg:pt-6">
+    <section class="hidden max-w-xl lg:block" aria-labelledby="welcome-heading">
+      <p class="mb-6 flex items-center gap-3 text-xs uppercase tracking-[0.24em] text-[#727563]">
+        <span class="block h-px w-10 bg-[#727563]" aria-hidden="true"></span>
+        Westerly House · Nashville
+      </p>
+      <h1 id="welcome-heading" class="max-w-lg text-[60px] font-normal leading-[0.98] tracking-[-0.025em] text-[#222222]" style="font-family: 'Canela Deck Web', Georgia, serif;">
+        A few words make a lasting impression.
+      </h1>
+      <p class="mt-7 max-w-md text-[17px] font-light leading-8 text-[#55584f]">
+        Share the part of your visit that stayed with you. Speak naturally—we’ll shape it into a review you can edit before anything is shared.
+      </p>
+      <div class="mt-10 flex items-start gap-8 border-t border-[#d6d2c4] pt-6 text-sm text-[#55584f]">
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.2em] text-[#727563]">Time</p>
+          <p class="mt-2">About 60 seconds</p>
+        </div>
+        <div class="h-12 w-px bg-[#d6d2c4]" aria-hidden="true"></div>
+        <div>
+          <p class="text-[11px] uppercase tracking-[0.2em] text-[#727563]">Control</p>
+          <p class="mt-2">Review every word</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto w-full max-w-[560px]" aria-labelledby="review-heading">
+      <div class="overflow-hidden rounded-[28px] border border-[#dedbd2] bg-[#fffefa] shadow-[0_18px_60px_rgba(37,40,42,0.08)] sm:rounded-[32px]" style="box-shadow: 0 18px 60px rgba(37, 40, 42, 0.08);">
+        <div class="px-6 pb-7 pt-7 sm:px-10 sm:pb-9 sm:pt-9">
+          <div class="mb-7 flex items-center justify-between gap-4">
+            <div class="flex min-w-0 items-center gap-3.5">
+              <div class="relative shrink-0">
+                <img src="assets/cristen-vernon-profile.png" alt="Cristen Vernon from the Westerly House leasing team" class="h-14 w-14 rounded-full object-cover ring-1 ring-[#d6d2c4] ring-offset-2 ring-offset-[#fffefa] sm:h-16 sm:w-16" />
+                <span class="absolute bottom-0 right-0 h-3.5 w-3.5 rounded-full border-2 border-[#fffefa] bg-[#727563]" aria-hidden="true"></span>
+              </div>
+              <div class="min-w-0">
+                <p class="text-[11px] uppercase tracking-[0.2em] text-[#727563]">For Cristen Vernon</p>
+                <p class="mt-1 truncate text-sm text-[#55584f]">Leasing team · Westerly House</p>
+              </div>
+            </div>
+            <p class="flex shrink-0 items-center gap-1.5 text-xs text-[#77796f]">
+              <i data-lucide="clock-3" class="h-3.5 w-3.5" aria-hidden="true"></i>
+              ~1 min
+            </p>
+          </div>
+
+          <div id="intro-state">
+            <div class="lg:hidden">
+              <h1 id="review-heading" class="text-[42px] font-normal leading-[1.02] tracking-[-0.02em] text-[#222222] sm:text-5xl" style="font-family: 'Canela Deck Web', Georgia, serif;">How did your visit feel?</h1>
+              <p class="mt-5 text-[16px] font-light leading-7 text-[#55584f]">Just speak naturally. We’ll turn your thoughts into a polished review you can edit.</p>
+            </div>
+            <div class="hidden lg:block">
+              <h2 class="text-[44px] font-normal leading-[1.02] tracking-[-0.02em] text-[#222222]" style="font-family: 'Canela Deck Web', Georgia, serif;">How did your visit feel?</h2>
+              <p class="mt-5 text-[16px] font-light leading-7 text-[#55584f]">Just speak naturally. We’ll turn your thoughts into a polished review you can edit.</p>
+            </div>
+
+            <div class="mt-7 rounded-2xl border border-[#e4d7cc] bg-[#f8eee7] px-4 py-4 sm:px-5">
+              <div class="flex items-start gap-3">
+                <i data-lucide="sparkles" class="mt-0.5 h-[18px] w-[18px] shrink-0 text-[#727563]" aria-hidden="true"></i>
+                <div>
+                  <p class="text-[11px] uppercase tracking-[0.18em] text-[#727563]">Not sure where to start?</p>
+                  <p class="mt-1.5 text-[15px] leading-6 text-[#3e413b]">“What stood out most about your experience?”</p>
+                </div>
+              </div>
+            </div>
+
+            <button id="start-button" type="button" class="group mt-6 flex min-h-16 w-full items-center justify-center gap-3 rounded-full bg-[#727563] px-6 py-4 text-[15px] font-medium tracking-[0.01em] text-white outline-none transition-all duration-200 hover:bg-[#5f6252] hover:shadow-lg active:scale-[0.99] focus-visible:ring-2 focus-visible:ring-[#25282a] focus-visible:ring-offset-4 focus-visible:ring-offset-[#fffefa]" aria-describedby="recording-note">
+              <span class="flex h-9 w-9 items-center justify-center rounded-full border border-white/35 bg-transparent transition-colors duration-200 group-hover:border-white/60">
+                <i data-lucide="mic" class="h-5 w-5" aria-hidden="true"></i>
+              </span>
+              <span>Start speaking</span>
+            </button>
+
+            <p id="recording-note" class="mt-4 flex items-center justify-center gap-2 text-center text-[12px] leading-5 text-[#77796f]">
+              <i data-lucide="shield-check" class="h-4 w-4 text-[#727563]" aria-hidden="true"></i>
+              Nothing is posted without your approval
+            </p>
+          </div>
+
+          <div id="recording-state" class="hidden" aria-live="polite">
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] text-[#727563]">
+                <span class="relative flex h-2.5 w-2.5" aria-hidden="true">
+                  <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-[#727563] opacity-40" style="animation-duration: 1800ms;"></span>
+                  <span class="relative inline-flex h-2.5 w-2.5 rounded-full bg-[#727563]"></span>
+                </span>
+                Voice conversation
+              </div>
+              <span id="timer" class="text-xs tabular-nums text-[#8b8d84]">0:00</span>
+            </div>
+
+            <div class="flex min-h-[330px] flex-col items-center justify-center pb-7 pt-9 text-center">
+              <div class="relative flex h-48 w-48 items-center justify-center sm:h-52 sm:w-52" aria-hidden="true">
+                <span class="absolute inset-0 animate-ping rounded-full bg-[#d6d2c4] opacity-25" style="animation-duration: 2600ms;"></span>
+                <span class="absolute inset-5 animate-pulse rounded-full bg-[#bfc1b4] opacity-55" style="animation-duration: 1900ms;"></span>
+                <span class="absolute inset-10 animate-pulse rounded-full bg-[#929681] opacity-80" style="animation-delay: 250ms; animation-duration: 1500ms;"></span>
+                <span class="absolute inset-[3.75rem] flex items-center justify-center rounded-full bg-[#727563] shadow-[0_16px_40px_rgba(114,117,99,0.24)]" style="box-shadow: 0 16px 40px rgba(114, 117, 99, 0.24);">
+                  <i data-lucide="audio-waveform" class="h-8 w-8 text-white" aria-hidden="true"></i>
+                </span>
+              </div>
+              <p class="mt-7 text-[23px] font-normal text-[#25282a]" style="font-family: 'Canela Deck Web', Georgia, serif;">Go ahead—I’m listening.</p>
+              <p id="live-transcript" class="mt-3 line-clamp-3 min-h-12 max-w-sm text-sm leading-6 text-[#77796f]">Tell me what stood out about your visit.</p>
+            </div>
+
+            <div class="flex items-center gap-3 rounded-full border border-[#dedbd2] bg-[#f3f1eb] p-2 pl-5 shadow-[0_8px_24px_rgba(37,40,42,0.06)]" style="box-shadow: 0 8px 24px rgba(37, 40, 42, 0.06);">
+              <div class="min-w-0 flex-1">
+                <p class="text-[11px] uppercase tracking-[0.16em] text-[#727563]">Listening</p>
+                <p class="mt-0.5 truncate text-xs text-[#77796f]">Speak naturally—no need to be perfect</p>
+              </div>
+              <button id="pause-button" type="button" class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-[#c9c6bd] bg-[#fffefa] text-[#55584f] outline-none transition-colors duration-200 hover:border-[#727563] hover:text-[#25282a] focus-visible:ring-2 focus-visible:ring-[#727563] focus-visible:ring-offset-2 focus-visible:ring-offset-[#f3f1eb]" aria-label="Pause voice conversation">
+                <i id="pause-icon" data-lucide="pause" class="h-4 w-4" aria-hidden="true"></i>
+              </button>
+              <button id="stop-button" type="button" class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[#25282a] text-white outline-none transition-colors duration-200 hover:bg-[#3d403f] focus-visible:ring-2 focus-visible:ring-[#727563] focus-visible:ring-offset-2 focus-visible:ring-offset-[#f3f1eb]" aria-label="Finish speaking and create review draft">
+                <i data-lucide="arrow-up" class="h-5 w-5" aria-hidden="true"></i>
+              </button>
+            </div>
+            <p class="mt-3 text-center text-[11px] text-[#8b8d84]">Tap the arrow when you’re finished</p>
+          </div>
+
+          <div id="review-state" class="hidden" aria-live="polite">
+            <div class="flex items-start gap-3.5">
+              <img src="assets/cristen-vernon-profile.png" alt="" class="h-10 w-10 shrink-0 rounded-full object-cover ring-1 ring-[#d6d2c4]" />
+              <div class="rounded-2xl rounded-tl-md bg-[#f3f1eb] px-4 py-3 text-sm leading-6 text-[#4f524a]">
+                Here’s what I heard. Make any edits you’d like, then continue when it feels right.
+              </div>
+            </div>
+
+            <div id="transcript-panel" class="mt-6">
+              <label for="transcript" class="flex items-center justify-between text-[11px] uppercase tracking-[0.18em] text-[#727563]">
+                <span>Your review draft</span>
+                <span class="normal-case tracking-normal text-[#8b8d84]">Editable</span>
+              </label>
+              <textarea id="transcript" rows="7" class="mt-2 w-full resize-none rounded-[22px] border border-[#c9c6bd] bg-white px-4 py-4 text-[15px] leading-6 text-[#25282a] outline-none transition-colors duration-200 placeholder:text-[#9a9b94] hover:border-[#727563] focus:border-[#727563] focus:ring-2 focus:ring-[#727563]/20" placeholder="Your words will appear here. You can edit anything before continuing."></textarea>
+            </div>
+
+            <div class="mt-4 flex items-center justify-between rounded-full border border-[#dedbd2] bg-[#f8f7f2] p-2 pl-4">
+              <div class="flex items-center gap-2.5 text-xs text-[#77796f]">
+                <button id="preview-button" type="button" class="flex h-9 w-9 items-center justify-center rounded-full bg-[#fffefa] text-[#727563] outline-none ring-1 ring-[#d6d2c4] transition-colors duration-200 hover:bg-[#eceae3] hover:text-[#25282a] focus-visible:ring-2 focus-visible:ring-[#727563]" aria-label="Play voice note">
+                  <i id="preview-icon" data-lucide="play" class="h-4 w-4" aria-hidden="true"></i>
+                </button>
+                <span>Listen back</span>
+              </div>
+              <span id="recording-length" class="pr-3 text-xs tabular-nums text-[#8b8d84]">0:00</span>
+              <audio id="audio-preview" class="hidden" preload="metadata"></audio>
+            </div>
+
+            <button id="use-button" type="button" class="mt-6 flex min-h-14 w-full items-center justify-center gap-2 rounded-full bg-[#727563] px-5 py-3.5 text-sm text-white outline-none transition-colors duration-200 hover:bg-[#5f6252] focus-visible:ring-2 focus-visible:ring-[#25282a] focus-visible:ring-offset-4 focus-visible:ring-offset-[#fffefa]">
+              <span>Approve &amp; continue</span>
+              <i data-lucide="arrow-right" class="h-4 w-4" aria-hidden="true"></i>
+            </button>
+            <button id="restart-button" type="button" class="mt-2 w-full rounded-full px-5 py-3 text-sm text-[#66695f] outline-none transition-colors duration-200 hover:bg-[#f3f1eb] hover:text-[#25282a] focus-visible:ring-2 focus-visible:ring-[#727563] focus-visible:ring-offset-2 focus-visible:ring-offset-[#fffefa]">Start over</button>
+          </div>
+
+          <div id="complete-state" class="hidden py-8 text-center" aria-live="polite">
+            <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full border border-[#a9ab9b] bg-[#f3f1eb] text-[#727563]">
+              <i data-lucide="check" class="h-7 w-7" aria-hidden="true"></i>
+            </div>
+            <p class="mt-7 text-[11px] uppercase tracking-[0.22em] text-[#727563]">Review approved</p>
+            <h2 class="mx-auto mt-3 max-w-sm text-[42px] font-normal leading-[1.04] tracking-[-0.02em] text-[#222222]" style="font-family: 'Canela Deck Web', Georgia, serif;">You’re all set.</h2>
+            <p class="mx-auto mt-5 max-w-sm text-[15px] leading-7 text-[#55584f]">Thank you for sharing your experience. Your approved draft is ready for the next step.</p>
+            <button id="edit-button" type="button" class="mt-7 inline-flex items-center gap-2 rounded-full border border-[#b9b7ae] px-5 py-3 text-sm text-[#55584f] outline-none transition-colors duration-200 hover:border-[#727563] hover:bg-[#f3f1eb] hover:text-[#25282a] focus-visible:ring-2 focus-visible:ring-[#727563] focus-visible:ring-offset-4 focus-visible:ring-offset-[#fffefa]">
+              <i data-lucide="pencil" class="h-4 w-4" aria-hidden="true"></i>
+              Make a change
+            </button>
+          </div>
+        </div>
+
+        <div class="border-t border-[#e6e3dc] bg-[#faf9f5] px-6 py-4 sm:px-10">
+          <p class="flex items-start gap-2.5 text-[11px] leading-[1.7] text-[#77796f]">
+            <i data-lucide="lock-keyhole" class="mt-0.5 h-3.5 w-3.5 shrink-0 text-[#727563]" aria-hidden="true"></i>
+            <span>Your voice input is used only to create your editable review draft. Please don’t include sensitive personal information.</span>
+          </p>
+        </div>
+      </div>
+
+      <p class="mt-5 text-center text-[11px] uppercase tracking-[0.18em] text-[#8b8d84]">Westerly House · Experience, thoughtfully shared</p>
+    </section>
+  </main>
+
+  <div id="error-toast" class="fixed inset-x-4 bottom-4 z-50 mx-auto hidden max-w-md rounded-2xl border border-[#dfc8c0] bg-[#fffefa] p-4 text-sm leading-6 text-[#71463f] shadow-xl" role="alert">
+    <div class="flex items-start gap-3">
+      <i data-lucide="circle-alert" class="mt-0.5 h-5 w-5 shrink-0" aria-hidden="true"></i>
+      <div>
+        <p class="font-medium">Microphone access is needed</p>
+        <p id="error-message" class="mt-1 text-[#7b6b66]">Allow microphone access in your browser, then try again.</p>
+      </div>
+      <button id="dismiss-error" type="button" class="ml-auto rounded-full p-1 text-[#77796f] outline-none transition-colors hover:bg-[#f3f1eb] hover:text-[#25282a] focus-visible:ring-2 focus-visible:ring-[#727563]" aria-label="Dismiss message">
+        <i data-lucide="x" class="h-4 w-4" aria-hidden="true"></i>
+      </button>
+    </div>
+  </div>
+
+  <script>
+    lucide.createIcons({ attrs: { 'stroke-width': 1.5 } });
+
+    const introState = document.getElementById('intro-state');
+    const recordingState = document.getElementById('recording-state');
+    const reviewState = document.getElementById('review-state');
+    const completeState = document.getElementById('complete-state');
+    const startButton = document.getElementById('start-button');
+    const stopButton = document.getElementById('stop-button');
+    const pauseButton = document.getElementById('pause-button');
+    const restartButton = document.getElementById('restart-button');
+    const useButton = document.getElementById('use-button');
+    const editButton = document.getElementById('edit-button');
+    const audioPreview = document.getElementById('audio-preview');
+    const previewButton = document.getElementById('preview-button');
+    const timer = document.getElementById('timer');
+    const recordingLength = document.getElementById('recording-length');
+    const liveTranscript = document.getElementById('live-transcript');
+    const transcriptPanel = document.getElementById('transcript-panel');
+    const transcript = document.getElementById('transcript');
+    const errorToast = document.getElementById('error-toast');
+    const errorMessage = document.getElementById('error-message');
+
+    let mediaRecorder;
+    let mediaStream;
+    let chunks = [];
+    let timerInterval;
+    let elapsedSeconds = 0;
+    let recognition;
+    let finalTranscript = '';
+    let audioUrl;
+
+    function showState(state) {
+      [introState, recordingState, reviewState, completeState].forEach((element) => element.classList.add('hidden'));
+      state.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+
+    function formatTime(seconds) {
+      const minutes = Math.floor(seconds / 60);
+      const remainder = String(seconds % 60).padStart(2, '0');
+      return `${minutes}:${remainder}`;
+    }
+
+    function showError(message) {
+      errorMessage.textContent = message;
+      errorToast.classList.remove('hidden');
+    }
+
+    function setupSpeechRecognition() {
+      const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SpeechRecognition) return;
+      recognition = new SpeechRecognition();
+      recognition.continuous = true;
+      recognition.interimResults = true;
+      recognition.lang = 'en-US';
+      recognition.onresult = (event) => {
+        let interim = '';
+        for (let index = event.resultIndex; index < event.results.length; index += 1) {
+          const words = event.results[index][0].transcript;
+          if (event.results[index].isFinal) finalTranscript += `${words} `;
+          else interim += words;
+        }
+        const visibleWords = `${finalTranscript}${interim}`.trim();
+        if (visibleWords) liveTranscript.textContent = visibleWords;
+      };
+      recognition.onerror = () => {};
+      try { recognition.start(); } catch (_) {}
+    }
+
+    async function startRecording() {
+      errorToast.classList.add('hidden');
+      if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) {
+        showError('Voice recording is not supported in this browser. Try the latest version of Chrome, Safari, or Edge.');
+        return;
+      }
+
+      try {
+        mediaStream = await navigator.mediaDevices.getUserMedia({
+          audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true }
+        });
+        chunks = [];
+        elapsedSeconds = 0;
+        finalTranscript = '';
+        liveTranscript.textContent = 'Tell me what stood out about your visit.';
+        mediaRecorder = new MediaRecorder(mediaStream);
+        mediaRecorder.ondataavailable = (event) => {
+          if (event.data.size > 0) chunks.push(event.data);
+        };
+        mediaRecorder.onstop = finishRecording;
+        mediaRecorder.start(250);
+        setupSpeechRecognition();
+        showState(recordingState);
+        timer.textContent = '0:00';
+        timerInterval = window.setInterval(() => {
+          if (mediaRecorder?.state === 'recording') elapsedSeconds += 1;
+          timer.textContent = formatTime(elapsedSeconds);
+          if (elapsedSeconds >= 90) stopRecording();
+        }, 1000);
+      } catch (error) {
+        showError(error?.name === 'NotAllowedError'
+          ? 'Allow microphone access in your browser, then select “Start speaking” again.'
+          : 'We couldn’t connect to your microphone. Check that it is available and try again.');
+      }
+    }
+
+    function stopRecording() {
+      if (mediaRecorder && mediaRecorder.state !== 'inactive') mediaRecorder.stop();
+      if (recognition) {
+        try { recognition.stop(); } catch (_) {}
+      }
+      window.clearInterval(timerInterval);
+    }
+
+    function finishRecording() {
+      mediaStream?.getTracks().forEach((track) => track.stop());
+      const mimeType = mediaRecorder?.mimeType || 'audio/webm';
+      const audioBlob = new Blob(chunks, { type: mimeType });
+      if (audioUrl) URL.revokeObjectURL(audioUrl);
+      audioUrl = URL.createObjectURL(audioBlob);
+      audioPreview.src = audioUrl;
+      recordingLength.textContent = formatTime(elapsedSeconds);
+      transcript.value = finalTranscript.trim();
+      showState(reviewState);
+      window.setTimeout(() => {
+        transcript.value = finalTranscript.trim();
+        transcript.focus();
+      }, 250);
+    }
+
+    function togglePause() {
+      if (!mediaRecorder || mediaRecorder.state === 'inactive') return;
+      const icon = document.getElementById('pause-icon');
+      if (mediaRecorder.state === 'recording') {
+        mediaRecorder.pause();
+        if (recognition) { try { recognition.stop(); } catch (_) {} }
+        pauseButton.setAttribute('aria-label', 'Resume voice conversation');
+        icon.setAttribute('data-lucide', 'play');
+        liveTranscript.textContent = 'Paused—take your time.';
+      } else {
+        mediaRecorder.resume();
+        setupSpeechRecognition();
+        pauseButton.setAttribute('aria-label', 'Pause voice conversation');
+        icon.setAttribute('data-lucide', 'pause');
+        liveTranscript.textContent = 'I’m listening again.';
+      }
+      lucide.createIcons({ attrs: { 'stroke-width': 1.5 } });
+    }
+
+    function restartRecording() {
+      audioPreview.pause();
+      if (audioUrl) URL.revokeObjectURL(audioUrl);
+      transcript.value = '';
+      startRecording();
+    }
+
+    function useRecording() {
+      showState(completeState);
+    }
+
+    function togglePreview() {
+      const icon = document.getElementById('preview-icon');
+      if (audioPreview.paused) {
+        audioPreview.play();
+        previewButton.setAttribute('aria-label', 'Pause voice note');
+        icon.setAttribute('data-lucide', 'pause');
+      } else {
+        audioPreview.pause();
+        previewButton.setAttribute('aria-label', 'Play voice note');
+        icon.setAttribute('data-lucide', 'play');
+      }
+      lucide.createIcons({ attrs: { 'stroke-width': 1.5 } });
+    }
+
+    startButton.addEventListener('click', startRecording);
+    stopButton.addEventListener('click', stopRecording);
+    pauseButton.addEventListener('click', togglePause);
+    restartButton.addEventListener('click', restartRecording);
+    useButton.addEventListener('click', useRecording);
+    previewButton.addEventListener('click', togglePreview);
+    audioPreview.addEventListener('ended', () => {
+      previewButton.setAttribute('aria-label', 'Play voice note');
+      document.getElementById('preview-icon').setAttribute('data-lucide', 'play');
+      lucide.createIcons({ attrs: { 'stroke-width': 1.5 } });
+    });
+    editButton.addEventListener('click', () => {
+      showState(reviewState);
+      transcript.focus();
+    });
+    document.getElementById('dismiss-error').addEventListener('click', () => errorToast.classList.add('hidden'));
+  </script>
+</body>
+</html>
